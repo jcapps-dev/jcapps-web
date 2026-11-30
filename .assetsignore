@@ -6,3 +6,6 @@
 CNAME
 assets/brand/generate.py
 assets/brand/README.md
+wrangler.jsonc
+node_modules
+.wrangler
