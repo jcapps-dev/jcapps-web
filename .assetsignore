@@ -1,0 +1,7 @@
+# Files that must never be served as static assets (Cloudflare Workers Builds)
+.git
+.gitignore
+.DS_Store
+.nojekyll
+CNAME
+assets/brand/generate.py
