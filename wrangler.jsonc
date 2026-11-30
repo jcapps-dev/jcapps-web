@@ -1,0 +1,16 @@
+// Cloudflare Workers config for jcapps.dev (static assets only).
+// Committed on purpose: without it, Workers Builds generates a default config on
+// every deploy that re-enables workers.dev, preview URLs and request logging.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jcapps-web",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "."
+  },
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": false
+  }
+}
