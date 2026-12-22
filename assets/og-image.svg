@@ -1,23 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#ffffff"/>
-  <!-- left: logo mark -->
-  <rect x="80" y="175" width="280" height="280" fill="#111110"/>
-  <path d="M167.5,262.5 L226,315 L167.5,367.5" fill="none" stroke="#99f6e4" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
-  <rect x="255" y="344" width="64" height="29" fill="#99f6e4"/>
-  <!-- right: text -->
-  <text x="440" y="282"
-    font-family="system-ui, sans-serif"
-    font-weight="600"
-    font-size="52"
-    fill="#111110">jcapps.dev</text>
-  <text x="440" y="348"
-    font-family="system-ui, sans-serif"
-    font-weight="400"
-    font-size="28"
-    fill="#52524e">Self-hosted tools, no database required.</text>
-  <text x="440" y="400"
-    font-family="ui-monospace, monospace"
-    font-weight="400"
-    font-size="22"
-    fill="#1f6e7a">PHP · Flat JSON · MIT</text>
+<style>@font-face{font-family:N;font-weight:200 800;src:url(fonts/newsreader.woff2)}</style>
+<rect width="1200" height="630" fill="#232b31"/>
+<g transform="translate(235 175) scale(4.4)" fill="none" stroke="#e4e6e4" stroke-width="4.5">  <path d="M50.750 14.640A25.500 25.500 0 1 0 50.750 49.360"/>
+  <path d="M36 25V38.500Q36 46.500 28 46.500H25.500"/>
+  <circle cx="36" cy="16.800" r="3.200" fill="#8fbad2" stroke="none"/>
+
+</g>
+<text x="560" y="352" font-family="N,Georgia,serif" font-weight="300" font-size="132" letter-spacing="-2" fill="#e4e6e4">jcapps</text>
 </svg>

@@ -1,0 +1,43 @@
+/* Gemeinsames CSS aller Seiten. Schriften liegen lokal, keine externen Anfragen. */
+@font-face{font-family:Newsreader;font-weight:200 800;font-display:swap;src:url(assets/fonts/newsreader.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400 700;font-display:swap;src:url(assets/fonts/instrument-sans.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#232b31;--ink:#e4e6e4;--soft:#a7b2b8;--blue:#8fbad2;--line:#3b464e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 20px/1.55 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+.page{max-width:976px;margin:0 auto;padding:64px 32px 56px}
+p{margin:0 0 .8em;text-wrap:pretty}
+a{color:inherit;text-decoration:underline;text-decoration-color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{color:var(--blue)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:2px}
+.home{display:inline-flex;align-items:center;gap:16px;font:500 18px/1 "Instrument Sans",Arial,sans-serif;text-decoration:none}
+.home img{display:block;width:60px;height:60px;margin-left:-4px}
+.intro{font-weight:300;font-size:clamp(28px,4.1vw,42px);line-height:1.24;letter-spacing:-.012em;margin:72px 0 0;max-width:21em;text-wrap:balance}
+.row{display:grid;grid-template-columns:216px minmax(0,1fr);gap:0 56px;margin-top:88px;padding-top:28px;border-top:1px solid var(--line)}
+h2{font-weight:400;font-size:28px;line-height:1.15;letter-spacing:-.005em;margin:0 0 14px}
+.facts{list-style:none;margin:0;padding:0;font:400 15px/1.7 "Instrument Sans",Arial,sans-serif;color:var(--soft)}
+.text{max-width:33em}
+.text>:last-child{margin-bottom:0}
+figure{margin:36px 0 0}
+.frame{background:#2d373e;border-radius:4px;padding:36px 36px 0;height:372px;overflow:hidden}
+.frame img{display:block;width:100%;max-width:470px;height:auto;margin:0 auto;border-radius:4px 4px 0 0;filter:brightness(.88)}
+figcaption{font:400 15px/1.5 "Instrument Sans",Arial,sans-serif;color:var(--soft);margin-top:12px}
+.loti{display:block;height:30px;box-sizing:content-box;padding:9px 12px;background:#e6e6db;border-radius:8px;margin-top:20px}
+footer{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:88px;padding-top:20px;border-top:1px solid var(--line);font:400 15px/1.5 "Instrument Sans",Arial,sans-serif;color:var(--soft)}
+footer a{text-decoration:none;padding-block:8px}footer a:hover{text-decoration:underline}
+footer span{padding-block:8px;margin-left:auto}
+@media(max-width:760px){
+ body{font-size:19px}.page{padding:32px 20px 40px}.intro{margin-top:48px}
+ .row{grid-template-columns:minmax(0,1fr);gap:22px;margin-top:60px;padding-top:24px}
+ .facts{display:flex;flex-wrap:wrap;gap:0 18px}.frame{padding:20px 20px 0;height:310px}
+ footer{margin-top:60px}footer span{margin-left:0;width:100%}
+}
+
+/* Unterseiten */
+.sub h1{font-weight:300;font-size:clamp(32px,4.1vw,42px);line-height:1.15;letter-spacing:-.012em;margin:72px 0 0}
+.prose{max-width:33em}
+.prose h2{font-size:24px;margin:44px 0 10px}
+.shots{list-style:none;margin:0;padding:0}
+.shots img{display:block;max-width:100%;max-height:640px;width:auto;height:auto;border-radius:4px;filter:brightness(.88)}
+.shots .row{margin-top:56px}
+.shots p{font-size:18px;margin:0 0 24px;max-width:33em}
+@media(max-width:760px){.sub h1{margin-top:48px}}
