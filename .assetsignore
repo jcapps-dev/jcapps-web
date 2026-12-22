@@ -9,3 +9,4 @@ assets/brand/README.md
 wrangler.jsonc
 node_modules
 .wrangler
+assets/og-image.svg
